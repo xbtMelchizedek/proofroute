@@ -1,0 +1,5 @@
+{
+  "id": "binary_search_bounds",
+  "instructions": "find(xs, x) returns the index of x in the sorted list xs, or -1 if absent. It must work for the first and last element and for an empty list.",
+  "target": "search.py"
+}

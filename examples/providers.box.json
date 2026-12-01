@@ -1,0 +1,6 @@
+{
+  "local/qwen2.5-coder-0.5b": {"venue": "local", "base_url": "http://127.0.0.1:8081", "model": "qwen2.5-coder-0.5b-instruct-q4_k_m", "pid_file": "/workspace/proofroute-models/srv05.pid"},
+  "local/qwen2.5-coder-1.5b": {"venue": "local", "base_url": "http://127.0.0.1:8082", "model": "qwen2.5-coder-1.5b-instruct-q4_k_m", "pid_file": "/workspace/proofroute-models/srv15.pid"},
+  "local/qwen2.5-coder-3b":   {"venue": "local", "base_url": "http://127.0.0.1:8083", "model": "qwen2.5-coder-3b-instruct-q4_k_m", "pid_file": "/workspace/proofroute-models/srv3.pid"},
+  "flop-testnet/qwen3-14b":   {"venue": "flop-testnet", "model": "qwen/qwen3-14b", "max_escrow": "1.0"}
+}

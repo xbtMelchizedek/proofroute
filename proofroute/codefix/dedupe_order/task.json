@@ -1,0 +1,5 @@
+{
+  "id": "dedupe_order",
+  "instructions": "dedupe(xs) returns the items of xs with duplicates removed, keeping the first occurrence and the original order.",
+  "target": "seqs.py"
+}

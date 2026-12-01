@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>proofroute · cost per passing fix</title>
+<meta name="description" content="Price per verified result, from real signed receipts. v0: Python code fixes checked by hidden tests.">
+<link rel="stylesheet" href="arc/foundation.css">
+<link rel="stylesheet" href="arc/badge.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Cost per passing fix</h1>
+    <p class="lede">What one <em>verified</em> result costs, by model. Every row comes from signed receipts of real runs; a fix counts only if a sandboxed verifier ran the job's committed tests (visible + hidden) and all passed.</p>
+    <p id="label" class="muted"></p>
+  </header>
+  <section class="metrics" id="metrics" aria-label="Totals"></section>
+  <section class="panel">
+    <h2>Code fix · Python · pytest (grade Code-A)</h2>
+    <div class="wrap"><table id="board"><thead><tr>
+      <th>model</th><th>venue</th><th class="num">passes</th><th class="num">pass rate</th>
+      <th class="num">buyer pays / pass</th><th class="num">server CPU-s / pass</th><th class="num">wall s / pass</th>
+      <th class="num">FLOPs / pass <span class="badge warning" title="2 × non-embedding params × tokens; see aimeter SPEC">est</span></th>
+      <th class="num">median latency</th></tr></thead><tbody></tbody></table></div>
+    <p class="note">Buyer pays = accepted bid + 5% fee, charged only on a pass. Self-hosted models bid 0, so the honest cost is the CPU they burned on <em>all</em> attempts, divided by passes. No USD is shown unless a receipt carries one: none of these runs had a per-call USD charge.</p>
+  </section>
+  <section class="panel">
+    <h2>Pending venues</h2>
+    <div class="wrap"><table id="pending"><thead><tr><th>venue / model</th><th>status</th></tr></thead><tbody></tbody></table></div>
+  </section>
+  <section class="panel">
+    <h2>Receipts</h2>
+    <p class="muted">One row per job. <span class="badge success">pass</span> released escrow; <span class="badge danger">fail</span> refunded the buyer in full.</p>
+    <div class="wrap"><table id="receipts"><thead><tr><th>task</th><th>model</th><th>result</th><th>verifier reason</th><th>receipt</th><th>meter record</th></tr></thead><tbody></tbody></table></div>
+  </section>
+  <p class="note">Open source, MIT: <a href="https://github.com/xbtMelchizedek/proofroute">proofroute</a> (jobs, escrow ledger, verifier) and <a href="https://github.com/xbtMelchizedek/aimeter">aimeter</a> (the signed per-call record each receipt embeds). Data: <a href="data/board.json">board.json</a>.</p>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

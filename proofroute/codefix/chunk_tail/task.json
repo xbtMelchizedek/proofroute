@@ -1,0 +1,5 @@
+{
+  "id": "chunk_tail",
+  "instructions": "chunks(xs, n) splits list xs into consecutive lists of length n; the last chunk may be shorter. n < 1 raises ValueError.",
+  "target": "seqs.py"
+}

@@ -1,0 +1,5 @@
+{
+  "id": "word_count_case",
+  "instructions": "word_counts(text) returns a dict mapping each lowercase word to its count. Words are runs of letters a-z (case-insensitive); everything else separates words.",
+  "target": "wc.py"
+}

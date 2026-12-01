@@ -1,0 +1,5 @@
+{
+  "id": "slugify_spaces",
+  "instructions": "slugify(s) lowercases s, turns every run of non-alphanumeric characters into one '-', and strips leading and trailing '-'.",
+  "target": "text.py"
+}

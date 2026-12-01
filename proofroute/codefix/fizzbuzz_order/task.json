@@ -1,0 +1,5 @@
+{
+  "id": "fizzbuzz_order",
+  "instructions": "fizzbuzz(n) returns 'FizzBuzz' when n is divisible by 15, 'Fizz' when divisible by 3, 'Buzz' when divisible by 5, else str(n).",
+  "target": "fb.py"
+}

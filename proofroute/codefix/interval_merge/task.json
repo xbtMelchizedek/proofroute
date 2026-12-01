@@ -1,0 +1,5 @@
+{
+  "id": "interval_merge",
+  "instructions": "merge(intervals) merges overlapping or touching [start, end] integer intervals and returns them sorted by start. Input may be unsorted.",
+  "target": "iv.py"
+}

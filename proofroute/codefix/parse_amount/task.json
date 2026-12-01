@@ -1,0 +1,5 @@
+{
+  "id": "parse_amount",
+  "instructions": "parse_amount(s) parses a decimal USD string like '12.34' or '7' into integer cents. It rejects negatives, more than two decimals, and empty input with ValueError. Do not use float.",
+  "target": "money.py"
+}

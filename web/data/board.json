@@ -1,0 +1,665 @@
+{
+ "v": "proofroute.board/0",
+ "label": "Real runs only \u00b7 Nov 30, 2026, 11:09\u201311:11 PM ET \u00b7 llama.cpp b12870 on one shared 8-vCPU box, no GPU \u00b7 10 tasks \u00d7 3 models, one attempt each, temperature 0 \u00b7 n = 10 per model: a small sample",
+ "rows": [
+  {
+   "task_type": "code-fix/python-pytest",
+   "venue": "local",
+   "model": "qwen2.5-coder-0.5b-instruct-q4_k_m",
+   "provider": "local-llama.cpp",
+   "attempts": 10,
+   "passes": 1,
+   "pass_rate": "1/10",
+   "asset": "USDC-sim",
+   "cost_basis": "self-hosted",
+   "buyer_cost_per_pass": "0",
+   "spend_per_pass": "0",
+   "usd_per_pass": null,
+   "server_cpu_s_per_pass": "90.9",
+   "wall_s_per_pass": "35.7",
+   "median_latency_ms": 1545,
+   "tokens_out_per_attempt": 52,
+   "flops_per_pass_est": "1846080000000",
+   "tasks": [
+    [
+     "binary_search_bounds",
+     false
+    ],
+    [
+     "chunk_tail",
+     false
+    ],
+    [
+     "dedupe_order",
+     false
+    ],
+    [
+     "fizzbuzz_order",
+     false
+    ],
+    [
+     "interval_merge",
+     false
+    ],
+    [
+     "median_even",
+     false
+    ],
+    [
+     "off_by_one_range",
+     true
+    ],
+    [
+     "parse_amount",
+     false
+    ],
+    [
+     "slugify_spaces",
+     false
+    ],
+    [
+     "word_count_case",
+     false
+    ]
+   ],
+   "receipts": [
+    {
+     "task": "binary_search_bounds",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "d4173d7a2738416849d9f60d0c87ad04f3863f0e9ad550c2b35fd0174f563660",
+     "meter": "4f1bb71d1d0ea758a6f4fe051493dcaea82127fc4aece3d7af3d49874d6b5438",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "chunk_tail",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "9484e7e121f79bd395827f97c25274241f8b76d613a386c4dcd7495e88590037",
+     "meter": "6d75c34e9f03a6f1621dd3c8dad360ccedb4e992ce1acf76486af77e03523a60",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "dedupe_order",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "ab4bc9d4697c651348ff710b63040c1c9ff1ed80c8e558861456c176a9f2921c",
+     "meter": "a78ca866c40aa705e330459a458b9d369a08c958c45dd8fa817a7817fbbd95c4",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "fizzbuzz_order",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "046ccfb08f99946a3ca1fdf0d848a29aee5fe515b40387dc1affc146cbd7dbb9",
+     "meter": "e7a36852496b99a400ee0f05879794d2526ce742627dc0ceb0a0eecbaf62ad44",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "interval_merge",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "bad9987962983e06e1c3038b64d0e942b32f2a562dd5c1fc7e39959b6e8477f2",
+     "meter": "12bc6dc72b700061309925e31e9a0775e9c755d1a64a202d41b94b865c5b9b3c",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "median_even",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "44b10ec542f524edaa0faf063de2a705641e1cf180b13384780dc302a216929c",
+     "meter": "2f5523673a5faf146fc928488f155d8d783f0d315183b66abb45b0fee4c415e7",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "off_by_one_range",
+     "pass": true,
+     "reason": "all tests pass",
+     "receipt": "bb273643bbb9d119ff78b67e09a86bc7df8df5c04cf4825c05b7fcccc85b9c33",
+     "meter": "8001322a02f25f38dc944f1988adeb61292f6b05bdc0f610077aaaf959ec6f42",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "parse_amount",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "371f9dd5c2fb6d44a6bc5e458df54b910e3115741ac959a3684bec69af75a34e",
+     "meter": "44006d1d7c91925901ea9ff21027f6ec470ffe0299a374dc74942f98586cf72d",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "slugify_spaces",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "c692e42926c223b21ddd005bff94a5b432df189e732450cced138e8a0946700d",
+     "meter": "9a07901a24cdbce5c35e1152b7fb2c53c7ea0e17ce3b99c08c058d46fd5eb4c0",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "word_count_case",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "77767d0240832b64005bc81140e5e878930a86758ea535573a2709acd5579157",
+     "meter": "e4f5b30935545ff04263567f000d5ea98d073daa8857e98c941eb73323ebc230",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    }
+   ]
+  },
+  {
+   "task_type": "code-fix/python-pytest",
+   "venue": "local",
+   "model": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+   "provider": "local-llama.cpp",
+   "attempts": 10,
+   "passes": 5,
+   "pass_rate": "5/10",
+   "asset": "USDC-sim",
+   "cost_basis": "self-hosted",
+   "buyer_cost_per_pass": "0",
+   "spend_per_pass": "0",
+   "usd_per_pass": null,
+   "server_cpu_s_per_pass": "23.4",
+   "wall_s_per_pass": "6.7",
+   "median_latency_ms": 2483,
+   "tokens_out_per_attempt": 60,
+   "flops_per_pass_est": "1387028000000",
+   "tasks": [
+    [
+     "binary_search_bounds",
+     true
+    ],
+    [
+     "chunk_tail",
+     true
+    ],
+    [
+     "dedupe_order",
+     true
+    ],
+    [
+     "fizzbuzz_order",
+     true
+    ],
+    [
+     "interval_merge",
+     false
+    ],
+    [
+     "median_even",
+     false
+    ],
+    [
+     "off_by_one_range",
+     true
+    ],
+    [
+     "parse_amount",
+     false
+    ],
+    [
+     "slugify_spaces",
+     false
+    ],
+    [
+     "word_count_case",
+     false
+    ]
+   ],
+   "receipts": [
+    {
+     "task": "binary_search_bounds",
+     "pass": true,
+     "reason": "all tests pass",
+     "receipt": "f7e5261d877c9135c45fb52bdd8cf8ac99cd5d7accb3ff062e197a8f976c7481",
+     "meter": "28f3a3aed4f2a00de6d5091318e3f658b5f4d1c4950faff5479264817e5b61a6",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "chunk_tail",
+     "pass": true,
+     "reason": "all tests pass",
+     "receipt": "6b13746ea16aab00cb4c9a3f430f8eef7e145a67147868c94fe2402862b74816",
+     "meter": "5a4b92a94d84f4e3a8fe402a7137fd743ac71618e46ee07300a258a69bed0de1",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "dedupe_order",
+     "pass": true,
+     "reason": "all tests pass",
+     "receipt": "5cc5139c700fda3dcac9509cadf5e8ed875b5214d3a5e508e8ab7aee2834474c",
+     "meter": "85d78015a01b970ed99659b8a15341800f9c4fd694a13c8b91c9cdd3e5490119",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "fizzbuzz_order",
+     "pass": true,
+     "reason": "all tests pass",
+     "receipt": "4c85d53745cdca6d15049a3152e28d90fbaaeca7a5b7b67377f773820dbf017d",
+     "meter": "0054bfc092f03e4bebb19a0b97fbc8c2b63a636e64d69065ce72ed7def2a9173",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "interval_merge",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "fb03a7b7ad68b6da45f5631775603d3f20472dfb32c9376cc129979f0396acc2",
+     "meter": "4fb4d912bdb78c2ff3fef2a8732b03dc8fb52613f5064bc29947e60eb585b943",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "median_even",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "9f0c317e19845a7a32ab12b99ecf6732f26a7c13f8f585b4724a25a7485097a0",
+     "meter": "66a47d228fda1b1fddccb2e73ef4469b5283bbc596864b970b8fbb392c4376e3",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "off_by_one_range",
+     "pass": true,
+     "reason": "all tests pass",
+     "receipt": "41cbffa26ff25ba51c2a2ff87caad194ecebd65a2ce695c13b227cb9cbc28090",
+     "meter": "7ba0668ecbd176025afa41582ae49a622494a697b7f4bf80ae42a0dcad68a988",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "parse_amount",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "5e9f310b98912e13d2d049383a8103208b75818a51e7107f8a4c43202cfbc8d3",
+     "meter": "75a7dd7d51ce34adafe93bb619ee476e377875c698499a0af407cb45c2b01832",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "slugify_spaces",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "bf8348d8ea8d0803adcc37afdc3709261bcc7268377aef8fcc4108a6d6f77265",
+     "meter": "dc63b5790ce831ab55e8585d72799e1f1cdfae1be1cec4904e12f3a34983227b",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "word_count_case",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "319fef26fcfddb202759b1184c9310394bcb18de04727f38243ab366ab9eabfb",
+     "meter": "ff39d439b36601bfa90b96b0eb5b541e2831c4b26a2f92bbdda7644a844fae3f",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    }
+   ]
+  },
+  {
+   "task_type": "code-fix/python-pytest",
+   "venue": "local",
+   "model": "qwen2.5-coder-3b-instruct-q4_k_m",
+   "provider": "local-llama.cpp",
+   "attempts": 10,
+   "passes": 6,
+   "pass_rate": "6/10",
+   "asset": "USDC-sim",
+   "cost_basis": "self-hosted",
+   "buyer_cost_per_pass": "0",
+   "spend_per_pass": "0",
+   "usd_per_pass": null,
+   "server_cpu_s_per_pass": "44.2",
+   "wall_s_per_pass": "11.3",
+   "median_latency_ms": 6786,
+   "tokens_out_per_attempt": 63,
+   "flops_per_pass_est": "2472686666667",
+   "tasks": [
+    [
+     "binary_search_bounds",
+     true
+    ],
+    [
+     "chunk_tail",
+     true
+    ],
+    [
+     "dedupe_order",
+     true
+    ],
+    [
+     "fizzbuzz_order",
+     true
+    ],
+    [
+     "interval_merge",
+     false
+    ],
+    [
+     "median_even",
+     false
+    ],
+    [
+     "off_by_one_range",
+     true
+    ],
+    [
+     "parse_amount",
+     false
+    ],
+    [
+     "slugify_spaces",
+     false
+    ],
+    [
+     "word_count_case",
+     true
+    ]
+   ],
+   "receipts": [
+    {
+     "task": "binary_search_bounds",
+     "pass": true,
+     "reason": "all tests pass",
+     "receipt": "ae93d9d5537096092902a1e2defb76b1c6a13d5c1a1d9bea4e48f50e3977f8ca",
+     "meter": "63a567d5c09cac698b6d92fcd331268be2c54a6da5362691969bc9a54b5b6567",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "chunk_tail",
+     "pass": true,
+     "reason": "all tests pass",
+     "receipt": "0d22ec5b18c389efb461347b79d923a0816cc4aec43143dec18a54df1766f0ca",
+     "meter": "930b8b0db51b6653995e9fa09cd872b09038d26a8f63ab3e2fcb395c03c915fa",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "dedupe_order",
+     "pass": true,
+     "reason": "all tests pass",
+     "receipt": "e2389dbef5265c5388c3da1b3b4fa740a27c334113994c566ea3939430349208",
+     "meter": "f53e408f00760087a333e6628ecfb1b2313d1380b88c3f8c7f35b8143c9af14d",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "fizzbuzz_order",
+     "pass": true,
+     "reason": "all tests pass",
+     "receipt": "1193fc71d172cf1b4b9d769361dc981d5c30394460744a90eb502dd2f9872ca2",
+     "meter": "842dd999f752ac214414ca9e6e75a78b47b37a5d643e81c696f8061d26a3f591",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "interval_merge",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "761ab2d480c6306a83f080a91cf4c0b0f55729a05ad4bfeae57bac1cacc5d02d",
+     "meter": "e6e6321c1edb0e32ab95eff0b0c98d2792582ed6e6ccba2c188cc0df99cd1aca",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "median_even",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "7618fc8d27a9c7dbd821cfa31fea9e1ce11a970aab364538a24cedaa882bb7fe",
+     "meter": "41f1f3f97d9e3c5e112dc8ef4f154b0b8e0f1a1b6696239697c7094f3c12c46d",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "off_by_one_range",
+     "pass": true,
+     "reason": "all tests pass",
+     "receipt": "055e01b0a8a63d3f88ca58d305ceb5eeb3c83d84e1aae6f4d6d2514a3233801e",
+     "meter": "dbcb756c43c5fdda4ae64940a77c643a82e3ff652cf6d0a00c0c6690b2551190",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "parse_amount",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "6eef809970bbbba76574a2cbcd6c69a530ec5aba95f52ea5c84badd50cb998c5",
+     "meter": "cafdfee2d384ebc66dd9dd21bcbf705b0095e6894cab7f87919739a6f529e610",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "slugify_spaces",
+     "pass": false,
+     "reason": "pytest exit 1",
+     "receipt": "f704c8a36864a53f64b6f8a2892eb45a432c1c8562225c9045ecaf8408503a06",
+     "meter": "dc7bf643f85c9ec5d1bbfb26c2ac0cba3c6286c4620feae4032564d122684da3",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    },
+    {
+     "task": "word_count_case",
+     "pass": true,
+     "reason": "all tests pass",
+     "receipt": "35b3443041f278bb15e23d7f7ea0c8c6932391bf08f5987e5d04560741519824",
+     "meter": "d52233568ea259928407cfee2c99804f579101418d5e948abde387e37d0e3a72",
+     "rail": {
+      "kind": "local"
+     },
+     "source": "2026-11-30-local.jsonl"
+    }
+   ]
+  }
+ ],
+ "runs_rejected": 0,
+ "pending": [
+  {
+   "venue": "flop-testnet/qwen3-14b",
+   "status": "Built and tested (fake CLI). No live job yet: the box testnet key held 0.34 FLOP free (read 11:06 PM ET), offers need 0.9 + fees, the faucet returned 503 at 11:01 PM ET and the testnet RPC timed out at 11:12 PM ET. The provider declines to bid rather than open a channel it cannot fund."
+  },
+  {
+   "venue": "openai / anthropic",
+   "status": "Adapters exist in aimeter; not run: no paid API spend in v0."
+  }
+ ],
+ "meter_index": {
+  "v": "aimeter.index/0",
+  "generated_ms": 1796098386562,
+  "source": "proofroute runs",
+  "records_verified": 30,
+  "records_rejected": 0,
+  "rows": [
+   {
+    "provider": "local-llama.cpp",
+    "model": "qwen2.5-coder-0.5b-instruct-q4_k_m",
+    "kind": "openai.chat",
+    "calls": 10,
+    "ok_calls": 10,
+    "tokens_in": 2044,
+    "tokens_out": 520,
+    "usd": {},
+    "native": {},
+    "flops_estimated": "1846080000000",
+    "flops_records": 10,
+    "wh_estimated": null,
+    "wh_records": 0,
+    "latency_ms_p50": 1591,
+    "latency_ms_p90": 1967,
+    "per_pass": {
+     "code-fix/python-pytest": {
+      "jobs": 10,
+      "passes": 1,
+      "native_per_pass": {},
+      "server_cpu_s_per_pass": "90.9",
+      "wall_s_per_pass": "35.724"
+     }
+    },
+    "first_ts_ms": 1796098148738,
+    "last_ts_ms": 1796098263906,
+    "record_ids": [
+     "4f1bb71d1d0ea758a6f4fe051493dcaea82127fc4aece3d7af3d49874d6b5438",
+     "6d75c34e9f03a6f1621dd3c8dad360ccedb4e992ce1acf76486af77e03523a60",
+     "a78ca866c40aa705e330459a458b9d369a08c958c45dd8fa817a7817fbbd95c4",
+     "e7a36852496b99a400ee0f05879794d2526ce742627dc0ceb0a0eecbaf62ad44",
+     "12bc6dc72b700061309925e31e9a0775e9c755d1a64a202d41b94b865c5b9b3c",
+     "2f5523673a5faf146fc928488f155d8d783f0d315183b66abb45b0fee4c415e7",
+     "8001322a02f25f38dc944f1988adeb61292f6b05bdc0f610077aaaf959ec6f42",
+     "44006d1d7c91925901ea9ff21027f6ec470ffe0299a374dc74942f98586cf72d",
+     "9a07901a24cdbce5c35e1152b7fb2c53c7ea0e17ce3b99c08c058d46fd5eb4c0",
+     "e4f5b30935545ff04263567f000d5ea98d073daa8857e98c941eb73323ebc230"
+    ]
+   },
+   {
+    "provider": "local-llama.cpp",
+    "model": "qwen2.5-coder-1.5b-instruct-q4_k_m",
+    "kind": "openai.chat",
+    "calls": 10,
+    "ok_calls": 10,
+    "tokens_in": 2044,
+    "tokens_out": 603,
+    "usd": {},
+    "native": {},
+    "flops_estimated": "6935140000000",
+    "flops_records": 10,
+    "wh_estimated": null,
+    "wh_records": 0,
+    "latency_ms_p50": 2681,
+    "latency_ms_p90": 4393,
+    "per_pass": {
+     "code-fix/python-pytest": {
+      "jobs": 10,
+      "passes": 5,
+      "native_per_pass": {},
+      "server_cpu_s_per_pass": "23.398",
+      "wall_s_per_pass": "6.75"
+     }
+    },
+    "first_ts_ms": 1796098159981,
+    "last_ts_ms": 1796098266336,
+    "record_ids": [
+     "28f3a3aed4f2a00de6d5091318e3f658b5f4d1c4950faff5479264817e5b61a6",
+     "5a4b92a94d84f4e3a8fe402a7137fd743ac71618e46ee07300a258a69bed0de1",
+     "85d78015a01b970ed99659b8a15341800f9c4fd694a13c8b91c9cdd3e5490119",
+     "0054bfc092f03e4bebb19a0b97fbc8c2b63a636e64d69065ce72ed7def2a9173",
+     "4fb4d912bdb78c2ff3fef2a8732b03dc8fb52613f5064bc29947e60eb585b943",
+     "66a47d228fda1b1fddccb2e73ef4469b5283bbc596864b970b8fbb392c4376e3",
+     "7ba0668ecbd176025afa41582ae49a622494a697b7f4bf80ae42a0dcad68a988",
+     "75a7dd7d51ce34adafe93bb619ee476e377875c698499a0af407cb45c2b01832",
+     "dc63b5790ce831ab55e8585d72799e1f1cdfae1be1cec4904e12f3a34983227b",
+     "ff39d439b36601bfa90b96b0eb5b541e2831c4b26a2f92bbdda7644a844fae3f"
+    ]
+   },
+   {
+    "provider": "local-llama.cpp",
+    "model": "qwen2.5-coder-3b-instruct-q4_k_m",
+    "kind": "openai.chat",
+    "calls": 10,
+    "ok_calls": 10,
+    "tokens_in": 2044,
+    "tokens_out": 634,
+    "usd": {},
+    "native": {},
+    "flops_estimated": "14836120000000",
+    "flops_records": 10,
+    "wh_estimated": null,
+    "wh_records": 0,
+    "latency_ms_p50": 6844,
+    "latency_ms_p90": 9458,
+    "per_pass": {
+     "code-fix/python-pytest": {
+      "jobs": 10,
+      "passes": 6,
+      "native_per_pass": {},
+      "server_cpu_s_per_pass": "44.235",
+      "wall_s_per_pass": "11.28"
+     }
+    },
+    "first_ts_ms": 1796098169847,
+    "last_ts_ms": 1796098273659,
+    "record_ids": [
+     "63a567d5c09cac698b6d92fcd331268be2c54a6da5362691969bc9a54b5b6567",
+     "930b8b0db51b6653995e9fa09cd872b09038d26a8f63ab3e2fcb395c03c915fa",
+     "f53e408f00760087a333e6628ecfb1b2313d1380b88c3f8c7f35b8143c9af14d",
+     "842dd999f752ac214414ca9e6e75a78b47b37a5d643e81c696f8061d26a3f591",
+     "e6e6321c1edb0e32ab95eff0b0c98d2792582ed6e6ccba2c188cc0df99cd1aca",
+     "41f1f3f97d9e3c5e112dc8ef4f154b0b8e0f1a1b6696239697c7094f3c12c46d",
+     "dbcb756c43c5fdda4ae64940a77c643a82e3ff652cf6d0a00c0c6690b2551190",
+     "cafdfee2d384ebc66dd9dd21bcbf705b0095e6894cab7f87919739a6f529e610",
+     "dc7bf643f85c9ec5d1bbfb26c2ac0cba3c6286c4620feae4032564d122684da3",
+     "d52233568ea259928407cfee2c99804f579101418d5e948abde387e37d0e3a72"
+    ]
+   }
+  ]
+ }
+}
